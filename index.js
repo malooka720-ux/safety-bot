@@ -16,8 +16,8 @@ const client = new Client({
 });
 
 // Replace these with your Discord channel IDs
-const WATCH_CHANNEL_ID = 'YOUR_CHANNEL_ID';
-const STAFF_CHANNEL_ID = 'YOUR_STAFF_CHANNEL_ID';
+const WATCH_CHANNEL_ID = '1586783343067013180';
+const STAFF_CHANNEL_ID = '1586782814941216789';
 
 client.on('messageCreate', async (message) => {
   if (!message.guild || message.author.bot) return;
